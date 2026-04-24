@@ -1,0 +1,27 @@
+KNOWLEDGE_BASE = [
+    {"id": 1, "topic": "Soil pH Management", "text": "Soil pH between 6.0 and 7.0 is ideal for most crops. Acidic soils below 5.5 can be amended with agricultural lime at 1-2 tons per acre, while alkaline soils above 7.5 may need sulfur applications. Testing should be done every 2-3 years.", "category": "Soil Management"},
+    {"id": 2, "topic": "Cover Cropping Benefits", "text": "Cover crops like crimson clover and winter rye prevent erosion by 50-90%, add 40-100 lbs of nitrogen per acre, and improve soil organic matter. Plant 4-6 weeks before first frost.", "category": "Soil Management"},
+    {"id": 3, "topic": "No-Till Farming", "text": "No-till farming preserves soil structure, increases earthworm populations by 2-5x, reduces fuel costs by 50-80%, and decreases soil erosion by 60-90%.", "category": "Soil Management"},
+    {"id": 4, "topic": "Drip Irrigation Efficiency", "text": "Drip irrigation delivers water directly to root zones with 90-95% efficiency, saving 30-50% water compared to flood irrigation. Use 1-2 gallons per hour per emitter.", "category": "Irrigation"},
+    {"id": 5, "topic": "Optimal Irrigation Timing", "text": "Watering early morning (4-7 AM) reduces evaporation by 30% and allows foliage to dry before nightfall, reducing fungal disease pressure.", "category": "Irrigation"},
+    {"id": 6, "topic": "IPM Hierarchy", "text": "IPM follows a threshold-based approach: monitor weekly, use cultural controls first, then biological (ladybugs eat 50-60 aphids/day), then least-toxic chemicals. Reduces pesticide use by 50-80%.", "category": "Pest Control"},
+    {"id": 7, "topic": "Neem Oil Application", "text": "Neem oil with 0.3-1.0% azadirachtin disrupts insect hormones, preventing molting. Effective against aphids, whiteflies. Apply 1-2 oz per gallon every 7-14 days.", "category": "Pest Control"},
+    {"id": 8, "topic": "Legume Nitrogen Fixation", "text": "Legumes fix 50-200 lbs of nitrogen per acre via Rhizobium bacteria. Soybeans fix 100-150 lbs. Inoculate seed with appropriate strain if first-time planting.", "category": "Crop Rotation"},
+    {"id": 9, "topic": "Disease Cycle Breaking", "text": "Minimum 3-year rotation breaks soil-borne diseases. Potatoes should not follow tomatoes for 3+ years to prevent late blight. Corn-soybean rotation reduces rootworm by 80%.", "category": "Crop Rotation"},
+    {"id": 10, "topic": "NPK Fundamentals", "text": "Nitrogen (N) drives leaf growth, Phosphorus (P) supports roots/flowering, Potassium (K) strengthens cell walls. Leafy greens need high N, fruiting crops higher K.", "category": "Fertilization"},
+    {"id": 11, "topic": "Post-Harvest Cooling", "text": "Field heat must be removed within 2 hours of harvest. Each hour of delay reduces shelf life by 10-20%. Hydrocooling is 10x faster than room cooling.", "category": "Harvesting"},
+    {"id": 12, "topic": "Agroforestry Integration", "text": "Integrating trees with crops increases productivity by 30-50%. Windbreaks increase yields 5-20%. Alley cropping provides 30-60 lbs N/acre/year.", "category": "Sustainable Farming"},
+]
+
+QUESTIONS_DB = [
+    {"id": 1, "category": "Soil Management", "text": "What is the ideal soil pH range for most agricultural crops?", "options": ["4.0 - 5.0", "6.0 - 7.0", "8.0 - 9.0", "5.0 - 6.0"], "correct": 1},
+    {"id": 2, "category": "Soil Management", "text": "Which describes the primary benefits of cover cropping and no-till farming?", "options": ["Increase soil temperature", "Eliminate synthetic fertilizer need", "Prevent erosion and preserve structure", "Reduce crop diversity"], "correct": 2},
+    {"id": 3, "category": "Irrigation", "text": "Drip irrigation reduces water usage compared to flood irrigation by approximately:", "options": ["5-10%", "15-25%", "30-50%", "70-90%"], "correct": 2},
+    {"id": 4, "category": "Irrigation", "text": "Why is early morning (4-7 AM) optimal for irrigation?", "options": ["Municipal pressure is highest", "Minimizes evaporation and dries foliage", "Soil absorbs fastest in dark", "Roots only active pre-dawn"], "correct": 1},
+    {"id": 5, "category": "Pest Control", "text": "Which describes the hierarchy of Integrated Pest Management (IPM)?", "options": ["Preventive pesticides first", "Cultural -> Biological -> Chemical thresholds", "Rely solely on biologicals", "Most potent chemical immediately"], "correct": 1},
+    {"id": 6, "category": "Pest Control", "text": "Neem oil is most effective against which pests?", "options": ["Large caterpillars", "Soil nematodes", "Soft-bodied insects like aphids", "Rodents"], "correct": 2},
+    {"id": 7, "category": "Crop Rotation", "text": "Why include legumes in rotation, and what rotation length breaks soil diseases?", "options": ["Larger biomass; 1-year", "Fix nitrogen via Rhizobium; 3-year min", "Repel insects; 5-year", "Increase pH; 2-year"], "correct": 1},
+    {"id": 8, "category": "Fertilization", "text": "What happens when nitrogen fertilizer is applied in excess?", "options": ["Plants become drought-resistant", "Lush growth attracts pests/delays maturity", "Root systems deepen", "Fruit sugar increases"], "correct": 1},
+    {"id": 9, "category": "Harvesting", "text": "Within how many hours should field heat be removed from produce?", "options": ["24 hours", "2 hours", "12 hours", "48 hours"], "correct": 1},
+    {"id": 10, "category": "Sustainable Farming", "text": "Precision agriculture uses which core technologies?", "options": ["Manual labor", "GPS guidance and VRT", "Satellite only", "Weather apps"], "correct": 1},
+]
